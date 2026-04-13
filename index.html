@@ -1,0 +1,2090 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diamond Nine — Premium Baseball Gear Built for the Game</title>
+  <meta name="description" content="Shop premium baseball bats, gloves, balls, and accessories at Diamond Nine. Pro-grade gear trusted by 10,000+ players. Free shipping over $75.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
+  <style>
+    /* ============================================
+       DIAMOND NINE — COMPLETE STYLE SYSTEM
+       ============================================ */
+    :root {
+      --navy: #0c1a2e;
+      --navy-deep: #070f1a;
+      --navy-light: #142a47;
+      --cream: #f5f0e8;
+      --cream-dark: #e8e0d0;
+      --gold: #c8a44e;
+      --gold-light: #dfc06e;
+      --gold-dark: #a88832;
+      --charcoal: #2a2a2a;
+      --white: #ffffff;
+      --red-accent: #c0392b;
+      --green: #27ae60;
+      --star: #f0b429;
+      --bg: var(--cream);
+      --surface: var(--white);
+      --text-primary: var(--navy);
+      --text-secondary: #4a5568;
+      --text-muted: #718096;
+      --font-display: 'DM Serif Display', Georgia, serif;
+      --font-body: 'DM Sans', -apple-system, sans-serif;
+      --radius: 8px;
+      --radius-lg: 16px;
+      --shadow-sm: 0 1px 3px rgba(12,26,46,0.06);
+      --shadow-md: 0 4px 20px rgba(12,26,46,0.08);
+      --shadow-lg: 0 12px 40px rgba(12,26,46,0.12);
+      --shadow-xl: 0 20px 60px rgba(12,26,46,0.16);
+      --max-width: 1280px;
+      --nav-height: 72px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--font-body);
+      font-size: 16px;
+      line-height: 1.6;
+      color: var(--text-primary);
+      background: var(--bg);
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+    img { max-width: 100%; display: block; }
+    a { text-decoration: none; color: inherit; }
+    button { cursor: pointer; border: none; background: none; font-family: inherit; }
+    ul { list-style: none; }
+
+    .container { max-width: var(--max-width); margin: 0 auto; padding: 0 24px; }
+    h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 400; line-height: 1.2; }
+    h1 { font-size: clamp(2.4rem, 5vw, 4rem); }
+    h2 { font-size: clamp(1.8rem, 3.5vw, 2.8rem); }
+    h3 { font-size: clamp(1.2rem, 2vw, 1.5rem); }
+    h4 { font-size: 1.1rem; }
+
+    .section { padding: 80px 0; }
+    .section-header { text-align: center; margin-bottom: 48px; }
+    .section-header p { color: var(--text-secondary); font-size: 1.05rem; max-width: 540px; margin: 12px auto 0; }
+    .section-label {
+      display: inline-block;
+      font-family: var(--font-body);
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      color: var(--gold);
+      margin-bottom: 8px;
+    }
+
+    /* BUTTONS */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 14px 32px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      border-radius: var(--radius);
+      transition: all 0.25s ease;
+      letter-spacing: 0.02em;
+    }
+    .btn-primary { background: var(--gold); color: var(--navy); }
+    .btn-primary:hover { background: var(--gold-light); transform: translateY(-2px); box-shadow: 0 6px 24px rgba(200,164,78,0.35); }
+    .btn-secondary { background: var(--navy); color: var(--cream); }
+    .btn-secondary:hover { background: var(--navy-light); transform: translateY(-2px); box-shadow: var(--shadow-lg); }
+    .btn-outline { border: 2px solid var(--navy); color: var(--navy); background: transparent; }
+    .btn-outline:hover { background: var(--navy); color: var(--cream); }
+    .btn-ghost { color: var(--gold); padding: 10px 0; font-weight: 600; }
+    .btn-ghost:hover { color: var(--gold-dark); }
+    .btn-ghost svg { transition: transform 0.2s; }
+    .btn-ghost:hover svg { transform: translateX(4px); }
+    .btn-sm { padding: 10px 20px; font-size: 0.85rem; }
+    .btn-lg { padding: 18px 40px; font-size: 1.05rem; }
+
+    /* ANNOUNCEMENT BAR */
+    .announcement-bar {
+      background: var(--navy);
+      color: var(--cream);
+      text-align: center;
+      padding: 10px 24px;
+      font-size: 0.82rem;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+    }
+    .announcement-bar strong { color: var(--gold); }
+
+    /* NAVIGATION */
+    .nav-wrapper {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(245,240,232,0.95);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(12,26,46,0.06);
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: var(--nav-height);
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--font-display);
+      font-size: 1.5rem;
+      color: var(--navy);
+    }
+    .nav-logo-icon {
+      width: 36px; height: 36px;
+      background: var(--navy);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--gold);
+      font-size: 1.1rem;
+    }
+    .nav-links { display: flex; align-items: center; gap: 32px; }
+    .nav-links a {
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+      transition: color 0.2s;
+      position: relative;
+    }
+    .nav-links a:hover, .nav-links a.active { color: var(--navy); }
+    .nav-links a.active::after {
+      content: '';
+      position: absolute;
+      bottom: -4px; left: 0;
+      width: 100%; height: 2px;
+      background: var(--gold);
+      border-radius: 1px;
+    }
+    .nav-actions { display: flex; align-items: center; gap: 16px; }
+    .nav-search, .nav-cart {
+      width: 40px; height: 40px;
+      display: flex; align-items: center; justify-content: center;
+      border-radius: 50%;
+      transition: background 0.2s;
+    }
+    .nav-search:hover, .nav-cart:hover { background: rgba(12,26,46,0.05); }
+    .nav-cart-badge {
+      position: absolute;
+      top: 2px; right: 2px;
+      width: 18px; height: 18px;
+      background: var(--gold);
+      color: var(--navy);
+      font-size: 0.65rem;
+      font-weight: 700;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .nav-cart { position: relative; }
+    .nav-mobile-toggle {
+      display: none;
+      width: 40px; height: 40px;
+      flex-direction: column;
+      align-items: center; justify-content: center; gap: 5px;
+    }
+    .nav-mobile-toggle span {
+      width: 22px; height: 2px;
+      background: var(--navy);
+      border-radius: 2px;
+      transition: all 0.3s;
+    }
+
+    /* ============================================
+       HERO
+       ============================================ */
+    .hero {
+      position: relative;
+      min-height: 90vh;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      background: var(--navy-deep);
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+    }
+    .hero-bg img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.35;
+    }
+    .hero-bg::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(7,15,26,0.92) 0%, rgba(12,26,46,0.75) 50%, rgba(7,15,26,0.85) 100%);
+    }
+    .hero-grain {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      opacity: 0.04;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+      background-size: 128px 128px;
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 680px;
+      padding: 0 24px;
+    }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 16px;
+      background: rgba(200,164,78,0.12);
+      border: 1px solid rgba(200,164,78,0.25);
+      border-radius: 100px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--gold);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 24px;
+    }
+    .hero h1 { color: var(--cream); margin-bottom: 20px; }
+    .hero h1 em { color: var(--gold); font-style: italic; }
+    .hero-subtitle {
+      font-size: 1.15rem;
+      color: rgba(245,240,232,0.65);
+      max-width: 520px;
+      margin-bottom: 36px;
+      line-height: 1.7;
+    }
+    .hero-actions { display: flex; gap: 16px; flex-wrap: wrap; }
+    .hero-stats {
+      display: flex;
+      gap: 40px;
+      margin-top: 56px;
+      padding-top: 32px;
+      border-top: 1px solid rgba(245,240,232,0.1);
+    }
+    .hero-stat-number { font-family: var(--font-display); font-size: 1.8rem; color: var(--gold); }
+    .hero-stat-label { font-size: 0.82rem; color: rgba(245,240,232,0.45); margin-top: 2px; }
+
+    /* ============================================
+       TRUST BAR
+       ============================================ */
+    .trust-bar {
+      background: var(--white);
+      border-bottom: 1px solid rgba(12,26,46,0.05);
+      padding: 24px 0;
+    }
+    .trust-items { display: flex; justify-content: center; gap: 48px; flex-wrap: wrap; }
+    .trust-item { display: flex; align-items: center; gap: 12px; font-size: 0.88rem; font-weight: 500; color: var(--text-secondary); }
+    .trust-icon {
+      width: 40px; height: 40px;
+      background: var(--cream);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.1rem;
+      flex-shrink: 0;
+    }
+
+    /* ============================================
+       CATEGORIES
+       ============================================ */
+    .categories-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+    .category-card {
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      aspect-ratio: 3/4;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 28px;
+      transition: transform 0.35s ease, box-shadow 0.35s ease;
+      cursor: pointer;
+    }
+    .category-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-xl); }
+    .category-card img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+    .category-card:hover img { transform: scale(1.08); }
+    .category-card::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, transparent 20%, rgba(7,15,26,0.85) 100%);
+      z-index: 1;
+    }
+    .category-card-content { position: relative; z-index: 2; }
+    .category-card h3 { color: var(--cream); margin-bottom: 4px; font-size: 1.4rem; }
+    .category-card p { font-size: 0.85rem; color: rgba(245,240,232,0.55); }
+
+    /* ============================================
+       PRODUCTS
+       ============================================ */
+    .products-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 24px; }
+    .product-card {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      position: relative;
+    }
+    .product-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+    .product-badge {
+      position: absolute;
+      top: 12px; left: 12px;
+      z-index: 3;
+      padding: 4px 10px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      border-radius: 4px;
+    }
+    .product-badge--new { background: var(--gold); color: var(--navy); }
+    .product-badge--sale { background: var(--red-accent); color: var(--white); }
+    .product-badge--best { background: var(--navy); color: var(--gold); }
+    .product-image {
+      position: relative;
+      aspect-ratio: 1;
+      background: #f8f6f2;
+      overflow: hidden;
+    }
+    .product-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+    .product-card:hover .product-image img { transform: scale(1.05); }
+    .product-image-overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(12,26,46,0.08);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      transition: opacity 0.25s;
+    }
+    .product-card:hover .product-image-overlay { opacity: 1; }
+    .product-quick-add {
+      padding: 10px 24px;
+      background: var(--navy);
+      color: var(--cream);
+      font-size: 0.82rem;
+      font-weight: 600;
+      border-radius: var(--radius);
+      transform: translateY(8px);
+      transition: transform 0.25s;
+    }
+    .product-card:hover .product-quick-add { transform: translateY(0); }
+    .product-info { padding: 16px 20px 20px; }
+    .product-category {
+      font-size: 0.72rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--gold-dark);
+      margin-bottom: 4px;
+    }
+    .product-title {
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      color: var(--navy);
+      margin-bottom: 6px;
+      line-height: 1.3;
+    }
+    .product-title a:hover { color: var(--gold-dark); }
+    .product-rating { display: flex; align-items: center; gap: 6px; margin-bottom: 10px; }
+    .product-stars { color: var(--star); font-size: 0.82rem; letter-spacing: 1px; }
+    .product-rating-count { font-size: 0.75rem; color: var(--text-muted); }
+    .product-price { display: flex; align-items: baseline; gap: 8px; }
+    .product-price-current { font-size: 1.15rem; font-weight: 700; color: var(--navy); }
+    .product-price-compare { font-size: 0.88rem; color: var(--text-muted); text-decoration: line-through; }
+
+    /* ============================================
+       FEATURED BANNER
+       ============================================ */
+    .featured-banner {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      min-height: 420px;
+      background: var(--navy);
+    }
+    .featured-banner-content {
+      padding: 60px 48px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .featured-banner-content .section-label { text-align: left; }
+    .featured-banner-content h2 { color: var(--cream); margin: 12px 0 16px; }
+    .featured-banner-content p { color: rgba(245,240,232,0.6); margin-bottom: 28px; max-width: 400px; }
+    .featured-banner-visual {
+      position: relative;
+      overflow: hidden;
+    }
+    .featured-banner-visual img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.6;
+    }
+
+    /* ============================================
+       TESTIMONIALS
+       ============================================ */
+    .testimonials-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .testimonial-card {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      box-shadow: var(--shadow-sm);
+      transition: box-shadow 0.3s, transform 0.3s;
+    }
+    .testimonial-card:hover { box-shadow: var(--shadow-md); transform: translateY(-3px); }
+    .testimonial-stars { color: var(--star); font-size: 0.9rem; margin-bottom: 16px; letter-spacing: 2px; }
+    .testimonial-text {
+      font-size: 0.95rem;
+      color: var(--text-secondary);
+      line-height: 1.7;
+      margin-bottom: 20px;
+      font-style: italic;
+    }
+    .testimonial-author { display: flex; align-items: center; gap: 12px; }
+    .testimonial-avatar {
+      width: 48px; height: 48px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+    .testimonial-name { font-weight: 600; font-size: 0.9rem; color: var(--navy); }
+    .testimonial-role { font-size: 0.78rem; color: var(--text-muted); }
+
+    /* ============================================
+       BENEFITS
+       ============================================ */
+    .benefits-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+    .benefit-card {
+      text-align: center;
+      padding: 32px 20px;
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.3s;
+    }
+    .benefit-card:hover { transform: translateY(-4px); }
+    .benefit-icon {
+      width: 56px; height: 56px;
+      margin: 0 auto 16px;
+      background: var(--cream);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.5rem;
+    }
+    .benefit-card h4 { margin-bottom: 8px; color: var(--navy); }
+    .benefit-card p { font-size: 0.85rem; color: var(--text-muted); line-height: 1.6; }
+
+    /* ============================================
+       NEWSLETTER
+       ============================================ */
+    .newsletter {
+      background: var(--navy);
+      border-radius: var(--radius-lg);
+      padding: 64px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .newsletter::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse at 50% 0%, rgba(200,164,78,0.08) 0%, transparent 60%);
+    }
+    .newsletter-content { position: relative; z-index: 1; }
+    .newsletter h2 { color: var(--cream); margin-bottom: 12px; }
+    .newsletter p { color: rgba(245,240,232,0.55); margin-bottom: 28px; max-width: 440px; margin-left: auto; margin-right: auto; }
+    .newsletter-form { display: flex; gap: 12px; max-width: 460px; margin: 0 auto; }
+    .newsletter-input {
+      flex: 1;
+      padding: 14px 20px;
+      border: 1px solid rgba(245,240,232,0.15);
+      border-radius: var(--radius);
+      background: rgba(245,240,232,0.06);
+      color: var(--cream);
+      font-size: 0.92rem;
+      font-family: var(--font-body);
+      outline: none;
+      transition: border-color 0.2s;
+    }
+    .newsletter-input::placeholder { color: rgba(245,240,232,0.3); }
+    .newsletter-input:focus { border-color: var(--gold); }
+
+    /* ============================================
+       LIFESTYLE BANNER
+       ============================================ */
+    .lifestyle-banner {
+      position: relative;
+      height: 500px;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+    }
+    .lifestyle-banner img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .lifestyle-banner::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, rgba(7,15,26,0.85) 0%, rgba(7,15,26,0.3) 100%);
+    }
+    .lifestyle-banner-content {
+      position: relative;
+      z-index: 2;
+      padding: 0 64px;
+      max-width: 550px;
+    }
+    .lifestyle-banner-content h2 { color: var(--cream); margin-bottom: 16px; }
+    .lifestyle-banner-content p { color: rgba(245,240,232,0.6); margin-bottom: 28px; line-height: 1.7; }
+
+    /* ============================================
+       FOOTER
+       ============================================ */
+    .footer {
+      background: var(--navy-deep);
+      color: rgba(245,240,232,0.5);
+      padding: 64px 0 32px;
+    }
+    .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 48px; margin-bottom: 48px; }
+    .footer-brand p { font-size: 0.88rem; line-height: 1.7; margin-top: 16px; max-width: 300px; }
+    .footer-logo { font-family: var(--font-display); font-size: 1.4rem; color: var(--cream); display: flex; align-items: center; gap: 8px; }
+    .footer-col h4 {
+      color: var(--cream);
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-bottom: 16px;
+    }
+    .footer-col ul li { margin-bottom: 10px; }
+    .footer-col ul li a { font-size: 0.88rem; transition: color 0.2s; }
+    .footer-col ul li a:hover { color: var(--gold); }
+    .footer-bottom {
+      border-top: 1px solid rgba(245,240,232,0.08);
+      padding-top: 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.82rem;
+    }
+    .footer-payments { display: flex; gap: 12px; }
+    .footer-payment-icon {
+      padding: 4px 10px;
+      background: rgba(245,240,232,0.06);
+      border-radius: 4px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: rgba(245,240,232,0.4);
+    }
+
+    /* ============================================
+       PAGE: ABOUT
+       ============================================ */
+    .page-hero {
+      position: relative;
+      padding: 80px 0;
+      text-align: center;
+      overflow: hidden;
+    }
+    .page-hero-bg {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+    }
+    .page-hero-bg img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.15;
+    }
+    .page-hero-bg::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: var(--navy);
+      opacity: 0.92;
+    }
+    .page-hero .container { position: relative; z-index: 2; }
+    .page-hero h1 { color: var(--cream); }
+    .page-hero p { color: rgba(245,240,232,0.55); max-width: 500px; margin: 12px auto 0; }
+    .about-story { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
+    .about-image {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      aspect-ratio: 4/3;
+    }
+    .about-image img { width: 100%; height: 100%; object-fit: cover; }
+    .about-values { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 48px; }
+
+    /* ============================================
+       PAGE: CONTACT
+       ============================================ */
+    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
+    .contact-form { display: flex; flex-direction: column; gap: 16px; }
+    .form-group label { display: block; font-size: 0.85rem; font-weight: 600; margin-bottom: 6px; color: var(--navy); }
+    .form-group input, .form-group textarea, .form-group select {
+      width: 100%;
+      padding: 12px 16px;
+      border: 1px solid var(--cream-dark);
+      border-radius: var(--radius);
+      font-family: var(--font-body);
+      font-size: 0.92rem;
+      background: var(--white);
+      outline: none;
+      transition: border-color 0.2s;
+    }
+    .form-group input:focus, .form-group textarea:focus { border-color: var(--gold); }
+    .form-group textarea { min-height: 140px; resize: vertical; }
+    .contact-info-card { padding: 24px; background: var(--white); border-radius: var(--radius-lg); box-shadow: var(--shadow-sm); }
+    .contact-info-card h4 { margin-bottom: 8px; }
+    .contact-info-card p { font-size: 0.9rem; color: var(--text-secondary); }
+
+    /* ============================================
+       PAGE: FAQ
+       ============================================ */
+    .faq-list { max-width: 720px; margin: 0 auto; }
+    .faq-item { border-bottom: 1px solid var(--cream-dark); padding: 20px 0; }
+    .faq-question {
+      width: 100%;
+      text-align: left;
+      font-family: var(--font-display);
+      font-size: 1.1rem;
+      color: var(--navy);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+    .faq-question::after { content: '+'; font-size: 1.4rem; color: var(--gold); flex-shrink: 0; transition: transform 0.3s; }
+    .faq-item.open .faq-question::after { transform: rotate(45deg); }
+    .faq-answer { max-height: 0; overflow: hidden; transition: max-height 0.35s ease, padding 0.35s ease; }
+    .faq-item.open .faq-answer { max-height: 300px; padding-top: 12px; }
+    .faq-answer p { font-size: 0.92rem; color: var(--text-secondary); line-height: 1.7; }
+
+    /* ============================================
+       PAGE: PRODUCT DETAIL
+       ============================================ */
+    .product-detail { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; padding: 48px 0; }
+    .product-gallery { position: sticky; top: calc(var(--nav-height) + 24px); }
+    .product-gallery-main {
+      aspect-ratio: 1;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      margin-bottom: 12px;
+      background: #f8f6f2;
+    }
+    .product-gallery-main img { width: 100%; height: 100%; object-fit: cover; }
+    .product-gallery-thumbs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+    .product-gallery-thumb {
+      aspect-ratio: 1;
+      border-radius: var(--radius);
+      overflow: hidden;
+      cursor: pointer;
+      border: 2px solid transparent;
+      transition: border-color 0.2s;
+      background: #f8f6f2;
+    }
+    .product-gallery-thumb img { width: 100%; height: 100%; object-fit: cover; }
+    .product-gallery-thumb.active, .product-gallery-thumb:hover { border-color: var(--gold); }
+    .product-detail-info h1 { font-size: 2rem; margin-bottom: 8px; }
+    .product-detail-price { font-size: 1.6rem; font-weight: 700; color: var(--navy); margin-bottom: 20px; }
+    .product-detail-price .compare { font-size: 1.1rem; color: var(--text-muted); text-decoration: line-through; font-weight: 400; margin-left: 8px; }
+    .product-detail-desc { color: var(--text-secondary); line-height: 1.8; margin-bottom: 28px; }
+    .variant-selector { margin-bottom: 24px; }
+    .variant-label { font-size: 0.85rem; font-weight: 600; margin-bottom: 8px; display: block; }
+    .variant-options { display: flex; gap: 8px; flex-wrap: wrap; }
+    .variant-option {
+      padding: 8px 18px;
+      border: 2px solid var(--cream-dark);
+      border-radius: var(--radius);
+      font-size: 0.85rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .variant-option:hover, .variant-option.active { border-color: var(--navy); background: var(--navy); color: var(--cream); }
+    .quantity-selector {
+      display: flex;
+      align-items: center;
+      border: 2px solid var(--cream-dark);
+      border-radius: var(--radius);
+      overflow: hidden;
+      width: fit-content;
+      margin-bottom: 24px;
+    }
+    .quantity-btn {
+      width: 44px; height: 44px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.1rem;
+      color: var(--navy);
+      transition: background 0.2s;
+    }
+    .quantity-btn:hover { background: var(--cream); }
+    .quantity-value {
+      width: 50px; text-align: center;
+      font-weight: 600; font-size: 1rem;
+      border-left: 1px solid var(--cream-dark);
+      border-right: 1px solid var(--cream-dark);
+      height: 44px;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .product-detail-actions { display: flex; gap: 12px; margin-bottom: 32px; }
+    .product-detail-features {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      padding: 24px;
+      background: var(--cream);
+      border-radius: var(--radius-lg);
+    }
+    .product-detail-feature { display: flex; align-items: center; gap: 10px; font-size: 0.88rem; color: var(--text-secondary); }
+    .product-detail-feature-icon {
+      width: 28px; height: 28px;
+      background: var(--white);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 0.85rem;
+      flex-shrink: 0;
+    }
+
+    /* ============================================
+       CART DRAWER
+       ============================================ */
+    .cart-overlay {
+      position: fixed; inset: 0;
+      background: rgba(7,15,26,0.5);
+      z-index: 2000;
+      opacity: 0; pointer-events: none;
+      transition: opacity 0.3s;
+    }
+    .cart-overlay.open { opacity: 1; pointer-events: all; }
+    .cart-drawer {
+      position: fixed;
+      top: 0; right: 0;
+      width: 420px; max-width: 100%;
+      height: 100%;
+      background: var(--white);
+      z-index: 2001;
+      transform: translateX(100%);
+      transition: transform 0.35s ease;
+      display: flex; flex-direction: column;
+    }
+    .cart-drawer.open { transform: translateX(0); }
+    .cart-header {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 24px;
+      border-bottom: 1px solid var(--cream-dark);
+    }
+    .cart-header h3 { font-size: 1.2rem; }
+    .cart-close {
+      width: 36px; height: 36px;
+      display: flex; align-items: center; justify-content: center;
+      border-radius: 50%; font-size: 1.2rem;
+      transition: background 0.2s;
+    }
+    .cart-close:hover { background: var(--cream); }
+    .cart-items { flex: 1; overflow-y: auto; padding: 24px; }
+    .cart-item { display: flex; gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--cream); }
+    .cart-item-image {
+      width: 80px; height: 80px;
+      border-radius: var(--radius);
+      overflow: hidden;
+      flex-shrink: 0;
+      background: #f8f6f2;
+    }
+    .cart-item-image img { width: 100%; height: 100%; object-fit: cover; }
+    .cart-item-info { flex: 1; }
+    .cart-item-title { font-weight: 600; font-size: 0.9rem; margin-bottom: 2px; }
+    .cart-item-variant { font-size: 0.78rem; color: var(--text-muted); margin-bottom: 8px; }
+    .cart-item-bottom { display: flex; justify-content: space-between; align-items: center; }
+    .cart-item-price { font-weight: 600; font-size: 0.9rem; }
+    .cart-item-remove { font-size: 0.78rem; color: var(--text-muted); transition: color 0.2s; }
+    .cart-item-remove:hover { color: var(--red-accent); }
+    .cart-upsell { margin-top: 20px; padding: 16px; background: var(--cream); border-radius: var(--radius-lg); }
+    .cart-upsell h4 { font-size: 0.85rem; font-family: var(--font-body); font-weight: 600; margin-bottom: 12px; }
+    .cart-upsell-item { display: flex; align-items: center; gap: 12px; padding: 8px 0; }
+    .cart-upsell-thumb {
+      width: 44px; height: 44px;
+      border-radius: var(--radius);
+      overflow: hidden;
+      flex-shrink: 0;
+      background: var(--white);
+    }
+    .cart-upsell-thumb img { width: 100%; height: 100%; object-fit: cover; }
+    .cart-upsell-info { flex: 1; }
+    .cart-upsell-name { font-size: 0.82rem; font-weight: 500; }
+    .cart-upsell-price { font-size: 0.78rem; color: var(--text-muted); }
+    .cart-upsell-add {
+      padding: 4px 12px;
+      border: 1px solid var(--navy);
+      border-radius: var(--radius);
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--navy);
+      transition: all 0.2s;
+    }
+    .cart-upsell-add:hover { background: var(--navy); color: var(--cream); }
+    .cart-footer { padding: 24px; border-top: 1px solid var(--cream-dark); }
+    .cart-subtotal { display: flex; justify-content: space-between; margin-bottom: 8px; font-size: 0.92rem; }
+    .cart-subtotal-total { font-weight: 700; font-size: 1.1rem; }
+    .cart-shipping-note { font-size: 0.78rem; color: var(--text-muted); margin-bottom: 16px; }
+    .cart-footer .btn { width: 100%; justify-content: center; }
+    .cart-continue { display: block; text-align: center; margin-top: 12px; font-size: 0.82rem; color: var(--text-muted); }
+    .cart-continue:hover { color: var(--navy); }
+
+    /* ============================================
+       PAGE: POLICY
+       ============================================ */
+    .policy-content { max-width: 720px; margin: 0 auto; }
+    .policy-content h2 { font-size: 1.5rem; margin: 40px 0 16px; }
+    .policy-content h2:first-child { margin-top: 0; }
+    .policy-content p { color: var(--text-secondary); line-height: 1.8; margin-bottom: 16px; }
+    .policy-content ul { padding-left: 24px; list-style: disc; margin-bottom: 16px; }
+    .policy-content ul li { color: var(--text-secondary); line-height: 1.8; margin-bottom: 6px; }
+
+    /* ============================================
+       ANIMATIONS
+       ============================================ */
+    @keyframes fadeInUp { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
+    .animate-in { opacity: 0; transform: translateY(24px); transition: opacity 0.6s ease, transform 0.6s ease; }
+    .animate-in.visible { opacity: 1; transform: translateY(0); }
+    .stagger-1 { transition-delay: 0.05s; }
+    .stagger-2 { transition-delay: 0.1s; }
+    .stagger-3 { transition-delay: 0.15s; }
+    .stagger-4 { transition-delay: 0.2s; }
+    .stagger-5 { transition-delay: 0.25s; }
+
+    /* ============================================
+       RESPONSIVE
+       ============================================ */
+    @media (max-width: 1024px) {
+      .categories-grid { grid-template-columns: repeat(2, 1fr); }
+      .benefits-grid { grid-template-columns: repeat(2, 1fr); }
+      .testimonials-grid { grid-template-columns: 1fr; }
+      .featured-banner { grid-template-columns: 1fr; }
+      .featured-banner-visual { min-height: 280px; }
+      .footer-grid { grid-template-columns: 1fr 1fr; gap: 32px; }
+      .about-story { grid-template-columns: 1fr; gap: 32px; }
+      .product-detail { grid-template-columns: 1fr; }
+      .product-gallery { position: static; }
+      .lifestyle-banner { height: 400px; }
+    }
+    @media (max-width: 768px) {
+      :root { --nav-height: 60px; }
+      .section { padding: 56px 0; }
+      .nav-links { display: none; }
+      .nav-mobile-toggle { display: flex; }
+      .hero { min-height: 75vh; }
+      .hero-stats { gap: 24px; flex-wrap: wrap; }
+      .hero-actions { flex-direction: column; }
+      .categories-grid { grid-template-columns: 1fr 1fr; }
+      .products-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+      .benefits-grid { grid-template-columns: 1fr; }
+      .newsletter { padding: 40px 24px; }
+      .newsletter-form { flex-direction: column; }
+      .footer-grid { grid-template-columns: 1fr; gap: 24px; }
+      .footer-bottom { flex-direction: column; gap: 12px; text-align: center; }
+      .contact-grid { grid-template-columns: 1fr; }
+      .about-values { grid-template-columns: 1fr; }
+      .trust-items { gap: 24px; }
+      .trust-item { font-size: 0.8rem; }
+      .cart-drawer { width: 100%; }
+      .lifestyle-banner { height: 350px; }
+      .lifestyle-banner-content { padding: 0 24px; }
+      .featured-banner-content { padding: 40px 24px; }
+    }
+    @media (max-width: 480px) {
+      .categories-grid { grid-template-columns: 1fr; }
+      .products-grid { grid-template-columns: 1fr; }
+      .product-info { padding: 12px 16px 16px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ==========================================
+       ANNOUNCEMENT BAR
+       ========================================== -->
+  <div class="announcement-bar">
+    Free shipping on orders over <strong>$75</strong> — Use code <strong>DIAMOND15</strong> for 15% off your first order
+  </div>
+
+  <!-- ==========================================
+       NAVIGATION
+       ========================================== -->
+  <div class="nav-wrapper">
+    <nav class="nav" role="navigation" aria-label="Main navigation">
+      <a href="#home" class="nav-logo">
+        <div class="nav-logo-icon">⚾</div>
+        Diamond Nine
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#shop">Shop</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="nav-cart" aria-label="Open cart" onclick="toggleCart()">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+          <span class="nav-cart-badge">2</span>
+        </button>
+        <button class="nav-mobile-toggle" aria-label="Menu" onclick="toggleMobileMenu()">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </div>
+
+  <!-- ==========================================
+       CART DRAWER
+       ========================================== -->
+  <div class="cart-overlay" id="cartOverlay" onclick="toggleCart()"></div>
+  <div class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+      <h3>Your Cart (2)</h3>
+      <button class="cart-close" onclick="toggleCart()">✕</button>
+    </div>
+    <div class="cart-items">
+      <div class="cart-item">
+        <div class="cart-item-image">
+          <img src="https://images.unsplash.com/photo-1578432156326-d23a9862b19a?w=200&h=200&fit=crop" alt="Velocity Pro BBCOR Bat" loading="lazy">
+        </div>
+        <div class="cart-item-info">
+          <div class="cart-item-title">Velocity Pro BBCOR Bat</div>
+          <div class="cart-item-variant">33" / -3 Drop</div>
+          <div class="cart-item-bottom">
+            <span class="cart-item-price">$279.99</span>
+            <button class="cart-item-remove">Remove</button>
+          </div>
+        </div>
+      </div>
+      <div class="cart-item">
+        <div class="cart-item-image">
+          <img src="https://images.unsplash.com/photo-1584735422182-54a4a9f0810f?w=200&h=200&fit=crop" alt="Elite Fielder Glove" loading="lazy">
+        </div>
+        <div class="cart-item-info">
+          <div class="cart-item-title">Elite Fielder Glove 12.5"</div>
+          <div class="cart-item-variant">Right Hand Throw / Tan</div>
+          <div class="cart-item-bottom">
+            <span class="cart-item-price">$189.99</span>
+            <button class="cart-item-remove">Remove</button>
+          </div>
+        </div>
+      </div>
+      <div class="cart-upsell">
+        <h4>You might also need</h4>
+        <div class="cart-upsell-item">
+          <div class="cart-upsell-thumb">
+            <img src="https://images.unsplash.com/photo-1612872087720-bb876e2e67d1?w=100&h=100&fit=crop" alt="Pro Socks" loading="lazy">
+          </div>
+          <div class="cart-upsell-info">
+            <div class="cart-upsell-name">Pro Performance Socks (3-Pack)</div>
+            <div class="cart-upsell-price">$24.99</div>
+          </div>
+          <button class="cart-upsell-add">+ Add</button>
+        </div>
+        <div class="cart-upsell-item">
+          <div class="cart-upsell-thumb">
+            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=100&h=100&fit=crop" alt="Glove Kit" loading="lazy">
+          </div>
+          <div class="cart-upsell-info">
+            <div class="cart-upsell-name">Glove Break-In Kit</div>
+            <div class="cart-upsell-price">$19.99</div>
+          </div>
+          <button class="cart-upsell-add">+ Add</button>
+        </div>
+      </div>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-subtotal"><span>Subtotal</span><span class="cart-subtotal-total">$469.98</span></div>
+      <p class="cart-shipping-note">Shipping calculated at checkout. Free shipping on orders $75+</p>
+      <a href="#checkout" class="btn btn-primary btn-lg" style="width:100%;justify-content:center;">Checkout</a>
+      <a href="#shop" class="cart-continue" onclick="toggleCart()">Continue Shopping</a>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       MAIN CONTENT
+       ========================================== -->
+  <main>
+
+    <!-- ========================================
+         PAGE: HOME
+         ======================================== -->
+    <div id="page-home">
+
+      <!-- HERO -->
+      <section class="hero" id="home">
+        <div class="hero-bg">
+          <img src="https://images.unsplash.com/photo-1566577739112-5180d4bf9390?w=1920&h=1080&fit=crop" alt="Baseball player at bat in a stadium" loading="eager">
+        </div>
+        <div class="hero-grain"></div>
+        <div class="container">
+          <div class="hero-content">
+            <div class="hero-badge">⚾ Trusted by 10,000+ Players</div>
+            <h1>Gear Up.<br>Play <em>Diamond.</em></h1>
+            <p class="hero-subtitle">
+              Pro-grade baseball equipment engineered for performance.
+              From the batter's box to the outfield — every piece is built
+              to help you play your best game.
+            </p>
+            <div class="hero-actions">
+              <a href="#shop" class="btn btn-primary btn-lg">Shop the Collection</a>
+              <a href="#about" class="btn btn-outline btn-lg" style="border-color:rgba(245,240,232,0.25);color:var(--cream);">Our Story →</a>
+            </div>
+            <div class="hero-stats">
+              <div>
+                <div class="hero-stat-number">10K+</div>
+                <div class="hero-stat-label">Players Equipped</div>
+              </div>
+              <div>
+                <div class="hero-stat-number">4.9★</div>
+                <div class="hero-stat-label">Average Rating</div>
+              </div>
+              <div>
+                <div class="hero-stat-number">48hr</div>
+                <div class="hero-stat-label">Fast Shipping</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TRUST BAR -->
+      <section class="trust-bar">
+        <div class="container">
+          <div class="trust-items">
+            <div class="trust-item">
+              <div class="trust-icon">🚚</div>
+              <div><strong>Free Shipping</strong><br><span style="font-size:0.78rem;color:var(--text-muted);">On orders over $75</span></div>
+            </div>
+            <div class="trust-item">
+              <div class="trust-icon">🔄</div>
+              <div><strong>30-Day Returns</strong><br><span style="font-size:0.78rem;color:var(--text-muted);">No questions asked</span></div>
+            </div>
+            <div class="trust-item">
+              <div class="trust-icon">🛡️</div>
+              <div><strong>1-Year Warranty</strong><br><span style="font-size:0.78rem;color:var(--text-muted);">On all equipment</span></div>
+            </div>
+            <div class="trust-item">
+              <div class="trust-icon">⭐</div>
+              <div><strong>Pro Quality</strong><br><span style="font-size:0.78rem;color:var(--text-muted);">Used by college athletes</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CATEGORIES -->
+      <section class="section" id="categories">
+        <div class="container">
+          <div class="section-header animate-in">
+            <span class="section-label">Shop by Category</span>
+            <h2>Find Your Edge</h2>
+            <p>Whether you're stepping up to the plate or taking the field, we've got the gear to match your game.</p>
+          </div>
+          <div class="categories-grid">
+            <a href="#shop" class="category-card animate-in stagger-1">
+              <img src="https://images.unsplash.com/photo-1578432156326-d23a9862b19a?w=600&h=800&fit=crop" alt="Baseball bats collection" loading="lazy">
+              <div class="category-card-content">
+                <h3>Bats</h3>
+                <p>12 products</p>
+              </div>
+            </a>
+            <a href="#shop" class="category-card animate-in stagger-2">
+              <img src="https://images.unsplash.com/photo-1584735422182-54a4a9f0810f?w=600&h=800&fit=crop" alt="Baseball gloves" loading="lazy">
+              <div class="category-card-content">
+                <h3>Gloves</h3>
+                <p>18 products</p>
+              </div>
+            </a>
+            <a href="#shop" class="category-card animate-in stagger-3">
+              <img src="https://images.unsplash.com/photo-1562077772-3bd90f776a40?w=600&h=800&fit=crop" alt="Baseballs" loading="lazy">
+              <div class="category-card-content">
+                <h3>Balls</h3>
+                <p>8 products</p>
+              </div>
+            </a>
+            <a href="#shop" class="category-card animate-in stagger-4">
+              <img src="https://images.unsplash.com/photo-1529768167801-9173d94c2a42?w=600&h=800&fit=crop" alt="Baseball accessories and helmet" loading="lazy">
+              <div class="category-card-content">
+                <h3>Accessories</h3>
+                <p>24 products</p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- FEATURED PRODUCTS -->
+      <section class="section" id="shop" style="background: var(--white);">
+        <div class="container">
+          <div class="section-header animate-in">
+            <span class="section-label">Featured Products</span>
+            <h2>Built for Performance</h2>
+            <p>Our most popular gear — tested by pros, loved by players at every level.</p>
+          </div>
+          <div class="products-grid">
+
+            <!-- Product 1: Velocity Pro BBCOR Bat -->
+            <div class="product-card animate-in stagger-1">
+              <span class="product-badge product-badge--best">Best Seller</span>
+              <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1578432156326-d23a9862b19a?w=500&h=500&fit=crop" alt="Velocity Pro BBCOR Baseball Bat" loading="lazy">
+                <div class="product-image-overlay">
+                  <button class="product-quick-add" onclick="toggleCart()">Quick Add</button>
+                </div>
+              </div>
+              <div class="product-info">
+                <div class="product-category">Bats</div>
+                <h3 class="product-title"><a href="#product-detail" onclick="navigateTo('product-detail')">Velocity Pro BBCOR Bat</a></h3>
+                <div class="product-rating">
+                  <span class="product-stars">★★★★★</span>
+                  <span class="product-rating-count">(142 reviews)</span>
+                </div>
+                <div class="product-price">
+                  <span class="product-price-current">$279.99</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Product 2: Elite Fielder Glove -->
+            <div class="product-card animate-in stagger-2">
+              <span class="product-badge product-badge--new">New</span>
+              <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1584735422182-54a4a9f0810f?w=500&h=500&fit=crop" alt="Elite Fielder Baseball Glove" loading="lazy">
+                <div class="product-image-overlay">
+                  <button class="product-quick-add" onclick="toggleCart()">Quick Add</button>
+                </div>
+              </div>
+              <div class="product-info">
+                <div class="product-category">Gloves</div>
+                <h3 class="product-title"><a href="#product-detail" onclick="navigateTo('product-detail')">Elite Fielder Glove 12.5"</a></h3>
+                <div class="product-rating">
+                  <span class="product-stars">★★★★★</span>
+                  <span class="product-rating-count">(98 reviews)</span>
+                </div>
+                <div class="product-price">
+                  <span class="product-price-current">$189.99</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Product 3: Pro Game Baseballs -->
+            <div class="product-card animate-in stagger-3">
+              <span class="product-badge product-badge--sale">20% Off</span>
+              <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1562077772-3bd90f776a40?w=500&h=500&fit=crop" alt="Pro Game Baseballs dozen" loading="lazy">
+                <div class="product-image-overlay">
+                  <button class="product-quick-add" onclick="toggleCart()">Quick Add</button>
+                </div>
+              </div>
+              <div class="product-info">
+                <div class="product-category">Balls</div>
+                <h3 class="product-title"><a href="#product-detail" onclick="navigateTo('product-detail')">Pro Game Baseballs (Dozen)</a></h3>
+                <div class="product-rating">
+                  <span class="product-stars">★★★★☆</span>
+                  <span class="product-rating-count">(67 reviews)</span>
+                </div>
+                <div class="product-price">
+                  <span class="product-price-current">$39.99</span>
+                  <span class="product-price-compare">$49.99</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Product 4: Pro Vision Helmet -->
+            <div class="product-card animate-in stagger-4">
+              <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1529768167801-9173d94c2a42?w=500&h=500&fit=crop" alt="Pro Vision Batting Helmet" loading="lazy">
+                <div class="product-image-overlay">
+                  <button class="product-quick-add" onclick="toggleCart()">Quick Add</button>
+                </div>
+              </div>
+              <div class="product-info">
+                <div class="product-category">Accessories</div>
+                <h3 class="product-title"><a href="#product-detail" onclick="navigateTo('product-detail')">Pro Vision Batting Helmet</a></h3>
+                <div class="product-rating">
+                  <span class="product-stars">★★★★★</span>
+                  <span class="product-rating-count">(54 reviews)</span>
+                </div>
+                <div class="product-price">
+                  <span class="product-price-current">$64.99</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Product 5: Diamond Cleats Pro -->
+            <div class="product-card animate-in stagger-5">
+              <span class="product-badge product-badge--best">Top Rated</span>
+              <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop" alt="Diamond Cleats Pro baseball shoes" loading="lazy">
+                <div class="product-image-overlay">
+                  <button class="product-quick-add" onclick="toggleCart()">Quick Add</button>
+                </div>
+              </div>
+              <div class="product-info">
+                <div class="product-category">Footwear</div>
+                <h3 class="product-title"><a href="#product-detail" onclick="navigateTo('product-detail')">Diamond Cleats Pro</a></h3>
+                <div class="product-rating">
+                  <span class="product-stars">★★★★★</span>
+                  <span class="product-rating-count">(89 reviews)</span>
+                </div>
+                <div class="product-price">
+                  <span class="product-price-current">$129.99</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+          <div style="text-align:center;margin-top:40px;">
+            <a href="#shop" class="btn btn-secondary">View All Products →</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- LIFESTYLE BANNER -->
+      <section class="section">
+        <div class="container">
+          <div class="lifestyle-banner animate-in">
+            <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?w=1400&h=600&fit=crop" alt="Baseball field at golden hour" loading="lazy">
+            <div class="lifestyle-banner-content">
+              <span class="section-label">Limited Edition</span>
+              <h2>The 2026 All-Star Collection</h2>
+              <p>Handcrafted with premium materials. Limited to 500 units. Designed for players who demand the absolute best — from the diamond to the dugout.</p>
+              <a href="#shop" class="btn btn-primary">Shop the Drop →</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FEATURED BANNER (Mid-page) -->
+      <section class="section" style="padding-top:0;">
+        <div class="container">
+          <div class="featured-banner animate-in">
+            <div class="featured-banner-content">
+              <span class="section-label">Engineered to Win</span>
+              <h2>Why Pros Choose Diamond Nine</h2>
+              <p>We don't just make gear — we engineer advantages. Our AlloyFlex barrel technology delivers a 15% larger sweet spot than the competition.</p>
+              <a href="#about" class="btn btn-primary">Learn Our Process →</a>
+            </div>
+            <div class="featured-banner-visual">
+              <img src="https://images.unsplash.com/photo-1471295253337-3ceaaedca402?w=800&h=600&fit=crop" alt="Baseball equipment close-up" loading="lazy">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TESTIMONIALS -->
+      <section class="section" style="background: var(--white);">
+        <div class="container">
+          <div class="section-header animate-in">
+            <span class="section-label">What Players Say</span>
+            <h2>Real Reviews from Real Players</h2>
+            <p>Don't take our word for it — hear from the players who trust Diamond Nine every game.</p>
+          </div>
+          <div class="testimonials-grid">
+            <div class="testimonial-card animate-in stagger-1">
+              <div class="testimonial-stars">★★★★★</div>
+              <p class="testimonial-text">"The Velocity Pro bat completely changed my swing. I gained 15 feet on my exit velo in the first week. The balance is unreal — it feels like an extension of your arms."</p>
+              <div class="testimonial-author">
+                <img class="testimonial-avatar" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=96&h=96&fit=crop&crop=face" alt="Marcus Johnson">
+                <div>
+                  <div class="testimonial-name">Marcus Johnson</div>
+                  <div class="testimonial-role">College Shortstop, D2</div>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-card animate-in stagger-2">
+              <div class="testimonial-stars">★★★★★</div>
+              <p class="testimonial-text">"I've gone through a dozen gloves in my career. The Elite Fielder is the first one that felt game-ready out of the box. Zero break-in time, perfect pocket depth."</p>
+              <div class="testimonial-author">
+                <img class="testimonial-avatar" src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=96&h=96&fit=crop&crop=face" alt="Sarah Rodriguez">
+                <div>
+                  <div class="testimonial-name">Sarah Rodriguez</div>
+                  <div class="testimonial-role">Travel Ball Coach</div>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-card animate-in stagger-3">
+              <div class="testimonial-stars">★★★★★</div>
+              <p class="testimonial-text">"My son plays 12U travel ball and we've tried every brand. Diamond Nine gear holds up better than anything else — and the prices are fair. We're customers for life."</p>
+              <div class="testimonial-author">
+                <img class="testimonial-avatar" src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=96&h=96&fit=crop&crop=face" alt="Tom Williams">
+                <div>
+                  <div class="testimonial-name">Tom Williams</div>
+                  <div class="testimonial-role">Baseball Dad & Coach</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- BENEFITS -->
+      <section class="section">
+        <div class="container">
+          <div class="section-header animate-in">
+            <span class="section-label">Why Diamond Nine</span>
+            <h2>The Diamond Nine Difference</h2>
+          </div>
+          <div class="benefits-grid">
+            <div class="benefit-card animate-in stagger-1">
+              <div class="benefit-icon">🔬</div>
+              <h4>Engineered Performance</h4>
+              <p>Every product is designed with input from pro scouts, coaches, and biomechanics experts.</p>
+            </div>
+            <div class="benefit-card animate-in stagger-2">
+              <div class="benefit-icon">💎</div>
+              <h4>Premium Materials</h4>
+              <p>We use Japanese leather, aerospace-grade alloys, and proprietary composite technology.</p>
+            </div>
+            <div class="benefit-card animate-in stagger-3">
+              <div class="benefit-icon">💰</div>
+              <h4>Fair Pricing</h4>
+              <p>Pro-quality gear without the pro markup. We sell direct to keep prices honest.</p>
+            </div>
+            <div class="benefit-card animate-in stagger-4">
+              <div class="benefit-icon">🤝</div>
+              <h4>Player-First Support</h4>
+              <p>Real humans who play the game. Reach us by text, email, or phone — we actually respond.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- NEWSLETTER -->
+      <section class="section">
+        <div class="container">
+          <div class="newsletter animate-in">
+            <div class="newsletter-content">
+              <h2>Join the Roster</h2>
+              <p>Get early access to new drops, exclusive deals, and gear tips from our coaching staff. No spam — just baseball.</p>
+              <form class="newsletter-form" onsubmit="event.preventDefault(); this.innerHTML='<p style=color:var(--gold);font-weight:600;padding:14px>Thanks for subscribing! Check your inbox.</p>';">
+                <input type="email" class="newsletter-input" placeholder="Enter your email" required>
+                <button type="submit" class="btn btn-primary">Subscribe</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div><!-- /page-home -->
+
+    <!-- ========================================
+         PAGE: PRODUCT DETAIL
+         ======================================== -->
+    <div id="page-product-detail" style="display:none;">
+      <section class="page-hero">
+        <div class="page-hero-bg">
+          <img src="https://images.unsplash.com/photo-1566577739112-5180d4bf9390?w=1920&h=300&fit=crop" alt="" loading="lazy">
+        </div>
+        <div class="container">
+          <p style="color:var(--gold);font-size:0.85rem;margin-bottom:8px;">Bats / BBCOR</p>
+          <h1>Velocity Pro BBCOR Bat</h1>
+          <p>The bat that changed the game. Now in its 3rd generation.</p>
+        </div>
+      </section>
+      <div class="container">
+        <div class="product-detail">
+          <div class="product-gallery">
+            <div class="product-gallery-main">
+              <img src="https://images.unsplash.com/photo-1578432156326-d23a9862b19a?w=800&h=800&fit=crop" alt="Velocity Pro BBCOR Bat - Main View" loading="lazy">
+            </div>
+            <div class="product-gallery-thumbs">
+              <div class="product-gallery-thumb active">
+                <img src="https://images.unsplash.com/photo-1578432156326-d23a9862b19a?w=200&h=200&fit=crop" alt="Bat view 1" loading="lazy">
+              </div>
+              <div class="product-gallery-thumb">
+                <img src="https://images.unsplash.com/photo-1471295253337-3ceaaedca402?w=200&h=200&fit=crop" alt="Bat view 2" loading="lazy">
+              </div>
+              <div class="product-gallery-thumb">
+                <img src="https://images.unsplash.com/photo-1566577739112-5180d4bf9390?w=200&h=200&fit=crop" alt="Bat in action" loading="lazy">
+              </div>
+              <div class="product-gallery-thumb">
+                <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?w=200&h=200&fit=crop" alt="Bat on field" loading="lazy">
+              </div>
+            </div>
+          </div>
+          <div class="product-detail-info">
+            <div class="product-rating" style="margin-bottom:12px;">
+              <span class="product-stars">★★★★★</span>
+              <span class="product-rating-count">142 reviews</span>
+            </div>
+            <h1>Velocity Pro BBCOR Bat</h1>
+            <div class="product-detail-price">$279.99</div>
+            <p class="product-detail-desc">
+              The Velocity Pro is engineered for hitters who demand maximum performance. Our proprietary AlloyFlex barrel technology delivers a massive sweet spot with a satisfying crack that turns heads in the dugout. The balanced swing weight lets you generate elite bat speed without sacrificing control.
+            </p>
+            <p class="product-detail-desc" style="margin-top:-16px;">
+              Whether you're a gap-to-gap line drive hitter or a power bat looking for extra carry, the Velocity Pro adapts to your swing. BBCOR certified for high school and college play.
+            </p>
+            <div class="variant-selector">
+              <span class="variant-label">Size</span>
+              <div class="variant-options">
+                <button class="variant-option">31" / -3</button>
+                <button class="variant-option active">32" / -3</button>
+                <button class="variant-option">33" / -3</button>
+                <button class="variant-option">34" / -3</button>
+              </div>
+            </div>
+            <div class="variant-selector">
+              <span class="variant-label">Color</span>
+              <div class="variant-options">
+                <button class="variant-option active">Navy / Gold</button>
+                <button class="variant-option">Black / Silver</button>
+                <button class="variant-option">White / Red</button>
+              </div>
+            </div>
+            <div style="margin-bottom:24px;">
+              <span class="variant-label">Quantity</span>
+              <div class="quantity-selector">
+                <button class="quantity-btn">−</button>
+                <div class="quantity-value">1</div>
+                <button class="quantity-btn">+</button>
+              </div>
+            </div>
+            <div class="product-detail-actions">
+              <button class="btn btn-primary btn-lg" onclick="toggleCart()" style="flex:1;justify-content:center;">Add to Cart — $279.99</button>
+              <button class="btn btn-outline btn-lg" style="padding:18px;">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              </button>
+            </div>
+            <div class="product-detail-features">
+              <div class="product-detail-feature">
+                <div class="product-detail-feature-icon">✓</div>
+                <span>BBCOR Certified (.50) — Legal for HS & College</span>
+              </div>
+              <div class="product-detail-feature">
+                <div class="product-detail-feature-icon">✓</div>
+                <span>AlloyFlex Barrel — 15% larger sweet spot</span>
+              </div>
+              <div class="product-detail-feature">
+                <div class="product-detail-feature-icon">✓</div>
+                <span>Carbon Composite Handle — Vibration dampening</span>
+              </div>
+              <div class="product-detail-feature">
+                <div class="product-detail-feature-icon">✓</div>
+                <span>Free shipping + 30-day no-questions return policy</span>
+              </div>
+              <div class="product-detail-feature">
+                <div class="product-detail-feature-icon">✓</div>
+                <span>1-year manufacturer warranty</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Related Products -->
+        <section class="section" style="padding-top:0;">
+          <div class="section-header"><h3 style="font-family:var(--font-body);font-weight:600;">You Might Also Like</h3></div>
+          <div class="products-grid" style="grid-template-columns: repeat(4, 1fr);">
+            <div class="product-card">
+              <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1584735422182-54a4a9f0810f?w=400&h=400&fit=crop" alt="Elite Fielder Glove" loading="lazy">
+              </div>
+              <div class="product-info">
+                <div class="product-category">Gloves</div>
+                <h3 class="product-title"><a href="#">Elite Fielder 12.5"</a></h3>
+                <div class="product-price"><span class="product-price-current">$189.99</span></div>
+              </div>
+            </div>
+            <div class="product-card">
+              <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1529768167801-9173d94c2a42?w=400&h=400&fit=crop" alt="Pro Vision Helmet" loading="lazy">
+              </div>
+              <div class="product-info">
+                <div class="product-category">Accessories</div>
+                <h3 class="product-title"><a href="#">Pro Vision Helmet</a></h3>
+                <div class="product-price"><span class="product-price-current">$64.99</span></div>
+              </div>
+            </div>
+            <div class="product-card">
+              <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1556906781-9a412961c28c?w=400&h=400&fit=crop" alt="Diamond Nine Jersey" loading="lazy">
+              </div>
+              <div class="product-info">
+                <div class="product-category">Apparel</div>
+                <h3 class="product-title"><a href="#">Diamond Nine Jersey</a></h3>
+                <div class="product-price"><span class="product-price-current">$54.99</span></div>
+              </div>
+            </div>
+            <div class="product-card">
+              <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1612872087720-bb876e2e67d1?w=400&h=400&fit=crop" alt="Bat Grip Tape" loading="lazy">
+              </div>
+              <div class="product-info">
+                <div class="product-category">Accessories</div>
+                <h3 class="product-title"><a href="#">Bat Grip Tape (3-Pack)</a></h3>
+                <div class="product-price"><span class="product-price-current">$14.99</span></div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <!-- ========================================
+         PAGE: ABOUT
+         ======================================== -->
+    <div id="page-about" style="display:none;">
+      <section class="page-hero">
+        <div class="page-hero-bg">
+          <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?w=1920&h=400&fit=crop" alt="Baseball diamond" loading="lazy">
+        </div>
+        <div class="container">
+          <span class="section-label">Est. 2019</span>
+          <h1>Our Story</h1>
+          <p>Built by players, for players. Here's how Diamond Nine came to be.</p>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container">
+          <div class="about-story animate-in">
+            <div>
+              <span class="section-label">How It Started</span>
+              <h2 style="margin-bottom:20px;">From the Dugout to Your Doorstep</h2>
+              <p style="color:var(--text-secondary);line-height:1.8;margin-bottom:16px;">
+                Diamond Nine was born in 2019 out of pure frustration. Our founder, Jake Mercer — a former D1 outfielder turned travel ball coach — watched too many families overpay for gear that fell apart by mid-season.
+              </p>
+              <p style="color:var(--text-secondary);line-height:1.8;margin-bottom:16px;">
+                He partnered with a former Rawlings engineer and a materials scientist from MIT to design equipment that matched the quality of legacy brands at a fraction of the price. The key? Selling direct to players and cutting out the middlemen.
+              </p>
+              <p style="color:var(--text-secondary);line-height:1.8;">
+                Today, Diamond Nine equips over 10,000 players across 48 states — from Little Leaguers to college athletes. We're still a small team, still player-obsessed, and still committed to making great gear accessible.
+              </p>
+            </div>
+            <div class="about-image">
+              <img src="https://images.unsplash.com/photo-1578432156326-d23a9862b19a?w=700&h=525&fit=crop" alt="Diamond Nine workshop with baseball equipment" loading="lazy">
+            </div>
+          </div>
+
+          <!-- Team Section -->
+          <div class="about-story animate-in" style="margin-top:80px;direction:rtl;">
+            <div style="direction:ltr;">
+              <span class="section-label">The Team</span>
+              <h2 style="margin-bottom:20px;">Players Who Build Gear</h2>
+              <p style="color:var(--text-secondary);line-height:1.8;margin-bottom:16px;">
+                Our team isn't just engineers and designers — we're players. Every member of Diamond Nine has competed at some level, from Little League to the minors. That experience shapes every decision we make.
+              </p>
+              <p style="color:var(--text-secondary);line-height:1.8;">
+                We test every prototype in real games before it ships. If it doesn't perform on the field, it doesn't leave our warehouse. That's our promise.
+              </p>
+            </div>
+            <div class="about-image" style="direction:ltr;">
+              <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?w=700&h=525&fit=crop" alt="Baseball team on the field" loading="lazy">
+            </div>
+          </div>
+
+          <div class="about-values animate-in" style="margin-top:64px;">
+            <div class="benefit-card">
+              <div class="benefit-icon">🎯</div>
+              <h4>Our Mission</h4>
+              <p>To make pro-quality baseball gear accessible to every player, regardless of budget or background.</p>
+            </div>
+            <div class="benefit-card">
+              <div class="benefit-icon">👁️</div>
+              <h4>Our Vision</h4>
+              <p>A world where a player's talent — not their wallet — determines how far they go in the game.</p>
+            </div>
+            <div class="benefit-card">
+              <div class="benefit-icon">❤️</div>
+              <h4>Our Values</h4>
+              <p>Quality without compromise. Honesty in pricing. Obsession with the player experience.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ========================================
+         PAGE: FAQ
+         ======================================== -->
+    <div id="page-faq" style="display:none;">
+      <section class="page-hero">
+        <div class="page-hero-bg">
+          <img src="https://images.unsplash.com/photo-1471295253337-3ceaaedca402?w=1920&h=400&fit=crop" alt="" loading="lazy">
+        </div>
+        <div class="container">
+          <h1>Frequently Asked Questions</h1>
+          <p>Everything you need to know about ordering, shipping, and our gear.</p>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container">
+          <div class="faq-list">
+            <div class="faq-item">
+              <button class="faq-question" onclick="toggleFaq(this)">How long does shipping take?</button>
+              <div class="faq-answer"><p>Standard shipping takes 3-5 business days. Expedited shipping (1-2 business days) is available for $12.99. All orders over $75 ship free with standard delivery. You'll receive a tracking number within 24 hours of placing your order.</p></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question" onclick="toggleFaq(this)">What is your return policy?</button>
+              <div class="faq-answer"><p>We offer a 30-day no-questions-asked return policy. If you're not satisfied with your purchase, simply initiate a return through our portal. We'll email you a prepaid shipping label. Refunds are processed within 3-5 business days of receiving the item.</p></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question" onclick="toggleFaq(this)">Are your bats BBCOR certified?</button>
+              <div class="faq-answer"><p>Yes — all of our BBCOR-certified bats carry the .50 stamp and are legal for high school and college play. We also offer USSSA and USA Baseball certified models for youth players. Check each product page for specific certifications.</p></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question" onclick="toggleFaq(this)">Do you offer team or bulk discounts?</button>
+              <div class="faq-answer"><p>Absolutely. We offer 15% off for orders of 10+ items and 20% off for orders of 25+. Contact our team sales department at teams@diamondnine.com for custom quotes on full team packages including bats, gloves, helmets, and uniforms.</p></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question" onclick="toggleFaq(this)">How do I choose the right bat size?</button>
+              <div class="faq-answer"><p>As a general rule: stand the bat upright next to your leg. If the knob reaches your hip, it's about right. For a more precise fit, check our Bat Sizing Guide on each product page, or email us your height, weight, and league — we'll recommend the perfect size.</p></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question" onclick="toggleFaq(this)">Do your gloves require a break-in period?</button>
+              <div class="faq-answer"><p>Our Elite and Pro series gloves are designed to be 80% game-ready out of the box. A short break-in of 1-2 weeks of catch is typical. We also include a free break-in kit with every glove purchase to speed up the process.</p></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question" onclick="toggleFaq(this)">What payment methods do you accept?</button>
+              <div class="faq-answer"><p>We accept all major credit cards (Visa, Mastercard, Amex, Discover), PayPal, Apple Pay, Google Pay, and Shop Pay. We also offer interest-free installment payments through Afterpay and Klarna on orders over $50.</p></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question" onclick="toggleFaq(this)">Do you ship internationally?</button>
+              <div class="faq-answer"><p>Currently we ship to the US and Canada. International shipping to additional countries is coming in 2026. Canadian orders typically arrive within 7-10 business days and may be subject to customs duties.</p></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ========================================
+         PAGE: CONTACT
+         ======================================== -->
+    <div id="page-contact" style="display:none;">
+      <section class="page-hero">
+        <div class="page-hero-bg">
+          <img src="https://images.unsplash.com/photo-1566577739112-5180d4bf9390?w=1920&h=400&fit=crop" alt="" loading="lazy">
+        </div>
+        <div class="container">
+          <h1>Get in Touch</h1>
+          <p>Questions about an order? Need gear advice? We're here to help.</p>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container">
+          <div class="contact-grid">
+            <div>
+              <h2 style="margin-bottom:24px;">Send Us a Message</h2>
+              <form class="contact-form" onsubmit="event.preventDefault(); this.innerHTML='<div style=text-align:center;padding:60px 0><h3 style=color:var(--green)>Message Sent!</h3><p style=color:var(--text-secondary)>We\\'ll get back to you within 24 hours.</p></div>';">
+                <div class="form-group">
+                  <label for="contact-name">Full Name</label>
+                  <input type="text" id="contact-name" placeholder="Your name" required>
+                </div>
+                <div class="form-group">
+                  <label for="contact-email">Email</label>
+                  <input type="email" id="contact-email" placeholder="you@example.com" required>
+                </div>
+                <div class="form-group">
+                  <label for="contact-subject">Subject</label>
+                  <select id="contact-subject">
+                    <option>Order Question</option>
+                    <option>Product Advice</option>
+                    <option>Return / Exchange</option>
+                    <option>Team Sales</option>
+                    <option>Other</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="contact-message">Message</label>
+                  <textarea id="contact-message" placeholder="Tell us what's on your mind..." required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-lg">Send Message</button>
+              </form>
+            </div>
+            <div>
+              <h2 style="margin-bottom:24px;">Other Ways to Reach Us</h2>
+              <div style="display:flex;flex-direction:column;gap:16px;">
+                <div class="contact-info-card">
+                  <h4>📧 Email</h4>
+                  <p>support@diamondnine.com</p>
+                  <p style="font-size:0.82rem;color:var(--text-muted);margin-top:4px;">We respond within 24 hours</p>
+                </div>
+                <div class="contact-info-card">
+                  <h4>📞 Phone</h4>
+                  <p>(555) 234-5678</p>
+                  <p style="font-size:0.82rem;color:var(--text-muted);margin-top:4px;">Mon–Fri, 9am–6pm EST</p>
+                </div>
+                <div class="contact-info-card">
+                  <h4>💬 Text</h4>
+                  <p>(555) 234-5678</p>
+                  <p style="font-size:0.82rem;color:var(--text-muted);margin-top:4px;">Fastest way to reach us</p>
+                </div>
+                <div class="contact-info-card">
+                  <h4>📍 Headquarters</h4>
+                  <p>1247 Diamond Lane, Suite 200<br>Austin, TX 78701</p>
+                </div>
+              </div>
+              <div style="margin-top:24px;border-radius:var(--radius-lg);overflow:hidden;">
+                <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?w=600&h=300&fit=crop" alt="Diamond Nine headquarters area" style="width:100%;height:200px;object-fit:cover;border-radius:var(--radius-lg);" loading="lazy">
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ========================================
+         PAGE: SHIPPING & RETURNS
+         ======================================== -->
+    <div id="page-policy" style="display:none;">
+      <section class="page-hero">
+        <div class="page-hero-bg">
+          <img src="https://images.unsplash.com/photo-1562077772-3bd90f776a40?w=1920&h=400&fit=crop" alt="" loading="lazy">
+        </div>
+        <div class="container">
+          <h1>Shipping & Returns</h1>
+          <p>Our policies, explained clearly. No fine print surprises.</p>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container">
+          <div class="policy-content">
+            <h2>Shipping Policy</h2>
+            <p>We ship all orders from our Austin, TX warehouse. Here's what to expect:</p>
+            <ul>
+              <li><strong>Standard Shipping (Free over $75):</strong> 3–5 business days. $5.99 flat rate under $75.</li>
+              <li><strong>Expedited Shipping:</strong> 1–2 business days for $12.99.</li>
+              <li><strong>Overnight Shipping:</strong> Next business day for $24.99 (order by 2pm EST).</li>
+              <li><strong>Canada:</strong> 7–10 business days. $14.99 flat rate.</li>
+            </ul>
+            <p>All orders include tracking. You'll receive a tracking email within 24 hours of purchase. Orders placed on weekends or holidays ship the next business day.</p>
+
+            <h2>Return Policy</h2>
+            <p>We want you to love your gear. If you don't, we make returns easy:</p>
+            <ul>
+              <li><strong>30-Day Window:</strong> Return any unused item within 30 days of delivery.</li>
+              <li><strong>Free Return Shipping:</strong> We email you a prepaid label — no cost to you.</li>
+              <li><strong>Full Refund:</strong> Processed to your original payment method within 3–5 business days of receipt.</li>
+              <li><strong>Exchanges:</strong> Need a different size? We'll ship the new item as soon as we receive your return.</li>
+            </ul>
+            <p>Items must be unused and in original packaging. Custom or personalized items (like engraved bats) are final sale.</p>
+
+            <h2>Warranty</h2>
+            <p>All Diamond Nine products carry a 1-year manufacturer warranty against defects in materials and workmanship. If your gear fails under normal use, we'll replace it free of charge. Contact support@diamondnine.com with your order number and photos of the defect.</p>
+
+            <h2>Damaged or Defective Items</h2>
+            <p>If your order arrives damaged, contact us within 48 hours with photos. We'll ship a replacement immediately — no need to wait for the return.</p>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ========================================
+         PAGE: CHECKOUT
+         ======================================== -->
+    <div id="page-checkout" style="display:none;">
+      <section class="page-hero" style="padding:40px 0;">
+        <div class="container">
+          <h1 style="font-size:1.8rem;">Checkout</h1>
+        </div>
+      </section>
+      <section class="section" style="padding-top:0;">
+        <div class="container">
+          <div style="display:grid;grid-template-columns:1fr 400px;gap:48px;max-width:960px;margin:0 auto;">
+            <div>
+              <h3 style="font-family:var(--font-body);font-weight:600;margin-bottom:20px;">Contact & Shipping</h3>
+              <form class="contact-form" onsubmit="event.preventDefault(); alert('Order placed! (Demo)');">
+                <div class="form-group">
+                  <label>Email</label>
+                  <input type="email" placeholder="you@example.com" required>
+                </div>
+                <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;">
+                  <div class="form-group"><label>First Name</label><input type="text" required></div>
+                  <div class="form-group"><label>Last Name</label><input type="text" required></div>
+                </div>
+                <div class="form-group"><label>Address</label><input type="text" placeholder="Street address" required></div>
+                <div style="display:grid;grid-template-columns:2fr 1fr 1fr;gap:16px;">
+                  <div class="form-group"><label>City</label><input type="text" required></div>
+                  <div class="form-group"><label>State</label><input type="text" required></div>
+                  <div class="form-group"><label>ZIP</label><input type="text" required></div>
+                </div>
+                <h3 style="font-family:var(--font-body);font-weight:600;margin:28px 0 20px;">Payment</h3>
+                <div style="display:flex;gap:12px;margin-bottom:20px;">
+                  <div class="footer-payment-icon" style="padding:8px 16px;">Stripe</div>
+                  <div class="footer-payment-icon" style="padding:8px 16px;">PayPal</div>
+                  <div class="footer-payment-icon" style="padding:8px 16px;">Shop Pay</div>
+                </div>
+                <div class="form-group"><label>Card Number</label><input type="text" placeholder="1234 5678 9012 3456" required></div>
+                <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;">
+                  <div class="form-group"><label>Expiry</label><input type="text" placeholder="MM/YY" required></div>
+                  <div class="form-group"><label>CVC</label><input type="text" placeholder="123" required></div>
+                </div>
+                <button type="submit" class="btn btn-primary btn-lg" style="width:100%;justify-content:center;margin-top:8px;">Place Order — $469.98</button>
+                <p style="text-align:center;font-size:0.78rem;color:var(--text-muted);margin-top:12px;">🔒 Secure checkout powered by Shopify. Your data is encrypted.</p>
+              </form>
+            </div>
+            <div>
+              <div style="background:var(--cream);border-radius:var(--radius-lg);padding:24px;position:sticky;top:calc(var(--nav-height) + 24px);">
+                <h4 style="font-family:var(--font-body);font-weight:600;margin-bottom:16px;">Order Summary</h4>
+                <div class="cart-item" style="border-color:var(--cream-dark);">
+                  <div class="cart-item-image" style="width:60px;height:60px;">
+                    <img src="https://images.unsplash.com/photo-1578432156326-d23a9862b19a?w=120&h=120&fit=crop" alt="Velocity Pro Bat" loading="lazy">
+                  </div>
+                  <div class="cart-item-info">
+                    <div class="cart-item-title">Velocity Pro BBCOR Bat</div>
+                    <div class="cart-item-variant">33" / -3 Drop</div>
+                    <div class="cart-item-price">$279.99</div>
+                  </div>
+                </div>
+                <div class="cart-item" style="border-color:var(--cream-dark);">
+                  <div class="cart-item-image" style="width:60px;height:60px;">
+                    <img src="https://images.unsplash.com/photo-1584735422182-54a4a9f0810f?w=120&h=120&fit=crop" alt="Elite Fielder Glove" loading="lazy">
+                  </div>
+                  <div class="cart-item-info">
+                    <div class="cart-item-title">Elite Fielder Glove 12.5"</div>
+                    <div class="cart-item-variant">RHT / Tan</div>
+                    <div class="cart-item-price">$189.99</div>
+                  </div>
+                </div>
+                <div style="border-top:1px solid var(--cream-dark);padding-top:16px;margin-top:8px;">
+                  <div class="cart-subtotal"><span>Subtotal</span><span>$469.98</span></div>
+                  <div class="cart-subtotal"><span>Shipping</span><span style="color:var(--green);font-weight:600;">FREE</span></div>
+                  <div class="cart-subtotal"><span>Tax</span><span>$38.78</span></div>
+                  <div class="cart-subtotal cart-subtotal-total" style="margin-top:12px;padding-top:12px;border-top:1px solid var(--cream-dark);">
+                    <span>Total</span><span>$508.76</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+  </main>
+
+  <!-- ==========================================
+       FOOTER
+       ========================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">⚾ Diamond Nine</div>
+          <p>Pro-grade baseball gear built for players who take the game seriously. Quality equipment, fair prices, and support from people who actually play.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Shop</h4>
+          <ul>
+            <li><a href="#shop">All Products</a></li>
+            <li><a href="#shop">Bats</a></li>
+            <li><a href="#shop">Gloves</a></li>
+            <li><a href="#shop">Balls</a></li>
+            <li><a href="#shop">Accessories</a></li>
+            <li><a href="#shop">Sale</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#policy">Shipping & Returns</a></li>
+            <li><a href="#">Careers</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#contact">Help Center</a></li>
+            <li><a href="#policy">Warranty Info</a></li>
+            <li><a href="#">Size Guide</a></li>
+            <li><a href="#">Track Order</a></li>
+            <li><a href="#">Team Sales</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Diamond Nine. All rights reserved.</p>
+        <div class="footer-payments">
+          <span class="footer-payment-icon">Visa</span>
+          <span class="footer-payment-icon">MC</span>
+          <span class="footer-payment-icon">Amex</span>
+          <span class="footer-payment-icon">PayPal</span>
+          <span class="footer-payment-icon">Shop Pay</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================
+       JAVASCRIPT
+       ========================================== -->
+  <script>
+    // Cart
+    function toggleCart() {
+      document.getElementById('cartOverlay').classList.toggle('open');
+      document.getElementById('cartDrawer').classList.toggle('open');
+      document.body.style.overflow = document.getElementById('cartDrawer').classList.contains('open') ? 'hidden' : '';
+    }
+
+    // Mobile menu
+    function toggleMobileMenu() {
+      const links = document.getElementById('navLinks');
+      if (links.style.display === 'flex') {
+        links.style.display = '';
+        links.removeAttribute('style');
+      } else {
+        links.style.display = 'flex';
+        links.style.flexDirection = 'column';
+        links.style.position = 'absolute';
+        links.style.top = 'var(--nav-height)';
+        links.style.left = '0';
+        links.style.right = '0';
+        links.style.background = 'rgba(245,240,232,0.98)';
+        links.style.padding = '16px 24px';
+        links.style.borderBottom = '1px solid var(--cream-dark)';
+        links.style.zIndex = '999';
+        links.style.backdropFilter = 'blur(16px)';
+      }
+    }
+
+    // FAQ
+    function toggleFaq(btn) {
+      btn.parentElement.classList.toggle('open');
+    }
+
+    // Page navigation
+    function navigateTo(pageId) {
+      document.querySelectorAll('[id^="page-"]').forEach(p => p.style.display = 'none');
+      const target = document.getElementById('page-' + pageId);
+      if (target) target.style.display = 'block';
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // Handle all hash links
+    const pageMap = {
+      '#home': 'page-home', '#shop': 'page-home', '#categories': 'page-home',
+      '#about': 'page-about', '#faq': 'page-faq', '#contact': 'page-contact',
+      '#policy': 'page-policy', '#checkout': 'page-checkout',
+      '#product-detail': 'page-product-detail'
+    };
+
+    document.querySelectorAll('a[href^="#"]').forEach(link => {
+      link.addEventListener('click', function(e) {
+        const href = this.getAttribute('href');
+        if (pageMap[href]) {
+          e.preventDefault();
+          navigateTo(pageMap[href].replace('page-', ''));
+          // Update active nav
+          document.querySelectorAll('.nav-links a').forEach(l => l.classList.remove('active'));
+          const navTarget = href === '#shop' || href === '#categories' ? '#home' : href;
+          const activeLink = document.querySelector('.nav-links a[href="' + navTarget + '"]');
+          if (activeLink) activeLink.classList.add('active');
+          // Close mobile menu
+          if (window.innerWidth <= 768) {
+            const navLinks = document.getElementById('navLinks');
+            navLinks.style.display = 'none';
+            navLinks.removeAttribute('style');
+          }
+        }
+      });
+    });
+
+    // Scroll animations
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
+    document.querySelectorAll('.animate-in').forEach(el => observer.observe(el));
+
+    // Variant selectors
+    document.querySelectorAll('.variant-options').forEach(group => {
+      group.querySelectorAll('.variant-option').forEach(option => {
+        option.addEventListener('click', function() {
+          group.querySelectorAll('.variant-option').forEach(o => o.classList.remove('active'));
+          this.classList.add('active');
+        });
+      });
+    });
+
+    // Quantity
+    document.querySelectorAll('.quantity-selector').forEach(selector => {
+      const valueEl = selector.querySelector('.quantity-value');
+      const [minus, plus] = selector.querySelectorAll('.quantity-btn');
+      minus.addEventListener('click', () => { let v = parseInt(valueEl.textContent); if (v > 1) valueEl.textContent = v - 1; });
+      plus.addEventListener('click', () => { valueEl.textContent = parseInt(valueEl.textContent) + 1; });
+    });
+
+    // Gallery thumbs
+    document.querySelectorAll('.product-gallery-thumb').forEach(thumb => {
+      thumb.addEventListener('click', function() {
+        document.querySelectorAll('.product-gallery-thumb').forEach(t => t.classList.remove('active'));
+        this.classList.add('active');
+        const mainImg = document.querySelector('.product-gallery-main img');
+        if (mainImg && this.querySelector('img')) {
+          mainImg.src = this.querySelector('img').src.replace('w=200', 'w=800').replace('h=200', 'h=800');
+        }
+      });
+    });
+
+    // Upsell add buttons
+    document.querySelectorAll('.cart-upsell-add').forEach(btn => {
+      btn.addEventListener('click', function() {
+        this.textContent = '✓ Added';
+        this.style.background = 'var(--green)';
+        this.style.color = 'white';
+        this.style.borderColor = 'var(--green)';
+        this.disabled = true;
+      });
+    });
+
+    // Lazy load images that are off-screen
+    if ('loading' in HTMLImageElement.prototype) {
+      // Browser supports native lazy loading — already set via attribute
+    } else {
+      // Fallback for older browsers
+      document.querySelectorAll('img[loading="lazy"]').forEach(img => {
+        img.src = img.src;
+      });
+    }
+  </script>
+
+</body>
+</html>
